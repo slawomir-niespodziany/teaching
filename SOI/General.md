@@ -44,8 +44,9 @@ Procesów klienckich jest wiele (w szczególności - więcej niż slotów). Każ
 Celem zadania jest zrozumienie potrzeby synchronizacji w systemie wieloprocesowym. System powinien mieć tak dobrane parametry, aby pokazać, że:
  - z wyłączoną synchronizacją nie działa poprawnie,
  - z włączoną synchronizacją działa poprawnie,
- 
+
 co to znaczy "poprawnie"?
+
 Ilość elementów powinna wynosić dziesiątki/setki tysięcy.
 
 #### Wymagania
