@@ -25,7 +25,7 @@ Zmodyfikuj algorytm szeregowania w systemie minix, w taki sposób aby obsługiwa
 
 Warto pamiętać, że zarówno operacja _sleep()_ jak i _printf()_ powoduje przeniesienie procesu do kolejki procesów zablokowanych (a następnie jego powrót do kolejki gotowych). E.g. _printf()_ analogicznie jak _scanf()_ obsługuje interakcję z terminalem - a więc dopóki ta interakcja nie jest zakończona, proces nie może kontynuować. Dla _scanf()_ jest to oczywiste. Dla _printf()_ działa analogicznie, jedynie "szybciej", czyli też z chwilową blokadą.
 
-### Synchronizacja procesów z uzyciem semaforów
+### Synchronizacja procesów z użyciem semaforów
 Zaimplementuj system skłądający się z procesu serwisującego elementy oraz procesów klienckich dostarczających elementy do obsługi przez serwis. 
 
 #### Proces serwisujący
@@ -52,5 +52,5 @@ Ilość elementów powinna wynosić dziesiątki/setki tysięcy.
 #### Wymagania
 Implementacja w C lub C++. Środowisko dowolne - np. Ubuntu. Uruchomienie przygotowanych przypadków testowych powinno przebiegać sprawnie - np. z użyciem skryptów w bash.
 
-### Synchronizacja wątków z uzyciem monitorów
+### Synchronizacja wątków z użyciem monitorów
 Zaimplementuj powyższe zadanie z użyciem wątków i monitora.
